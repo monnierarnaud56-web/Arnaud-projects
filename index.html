@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets Perso — Arnaud</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #090d16;
+      color: #f3f4f6;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between p-6 md:p-12">
+
+  <div class="max-w-4xl mx-auto w-full flex-grow flex flex-col justify-center">
+    
+    <!-- EN-TÊTE PRINCIPAL -->
+    <header class="text-center mb-12 space-y-3">
+      <span class="px-3 py-1 text-xs font-bold uppercase tracking-widest text-indigo-400 bg-indigo-500/10 border border-indigo-500/20 rounded-full">
+        Dashboard Central
+      </span>
+      <h1 class="text-4xl md:text-5xl font-black tracking-tight text-white">
+        Projet perso Arnaud
+      </h1>
+      <p class="text-slate-400 text-sm md:text-base max-w-md mx-auto">
+        Accès direct aux applications web et outils de productivité.
+      </p>
+    </header>
+
+    <!-- GRILLE DES 2 PROJETS -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <!-- PROJET 1 : ONE THINGS -->
+      <a 
+        href="https://one-things-m39skym3e-heisenamon.vercel.app/" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="group relative bg-slate-900/80 border border-slate-800 hover:border-emerald-500/50 rounded-3xl p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-emerald-500/10 flex flex-col justify-between"
+      >
+        <div class="space-y-4">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-emerald-600 to-teal-500 flex items-center justify-center text-white font-black text-2xl shadow-lg shadow-emerald-500/20">
+            1
+          </div>
+          <div>
+            <h2 class="text-xl font-extrabold text-white group-hover:text-emerald-400 transition">
+              OneThings
+            </h2>
+            <p class="text-slate-400 text-xs mt-1 leading-relaxed">
+              Gestionnaire de tâches anti-procrastination. Vide-tête, découpage micro et mode Hyper-Focus.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-8 flex items-center gap-2 text-xs font-bold text-emerald-400">
+          <span>Ouvrir l'application</span>
+          <span class="transition-transform group-hover:translate-x-1">➔</span>
+        </div>
+      </a>
+
+      <!-- PROJET 2 : FOLLOW UP -->
+      <a 
+        href="https://follow-p4izzh5ks-heisenamon.vercel.app/" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="group relative bg-slate-900/80 border border-slate-800 hover:border-indigo-500/50 rounded-3xl p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-indigo-500/10 flex flex-col justify-between"
+      >
+        <div class="space-y-4">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-indigo-600 to-blue-500 flex items-center justify-center text-white font-black text-2xl shadow-lg shadow-indigo-500/20">
+            F
+          </div>
+          <div>
+            <h2 class="text-xl font-extrabold text-white group-hover:text-indigo-400 transition">
+              Follow Up
+            </h2>
+            <p class="text-slate-400 text-xs mt-1 leading-relaxed">
+              Plateforme de suivi, traçabilité et gestion des actions.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-8 flex items-center gap-2 text-xs font-bold text-indigo-400">
+          <span>Ouvrir l'application</span>
+          <span class="transition-transform group-hover:translate-x-1">➔</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="text-center text-slate-600 text-xs py-6">
+    © Arnaud — Tous droits réservés
+  </footer>
+
+</body>
+</html>
